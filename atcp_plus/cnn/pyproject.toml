@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atcp-cnn"
+version = "0.1.0"
+description = "ATCP++: reconstruction-based channel pruning with ridge compensation for CNNs"
+requires-python = ">=3.9"
+dependencies = ["torch>=2.1", "numpy", "scipy", "pandas", "matplotlib"]
+
+[project.optional-dependencies]
+bench = ["torch-pruning", "onnxruntime", "onnx", "nvidia-ml-py"]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["atcp_cnn"]

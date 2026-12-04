@@ -1,0 +1,10 @@
+# torch / torchvision are preinstalled on Google Colab; install them yourself elsewhere (https://pytorch.org)
+numpy
+scipy
+pandas
+matplotlib
+pytest
+torch-pruning
+onnxruntime
+onnx
+nvidia-ml-py

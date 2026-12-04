@@ -1,0 +1,4 @@
+-r ../requirements.txt
+scipy>=1.10
+pytest
+# CNN extras (only for atcp_plus/cnn): torch-pruning, onnxruntime, onnx, nvidia-ml-py

@@ -52,3 +52,14 @@ pip-wheel-metadata/
 # OS
 .DS_Store
 Thumbs.db
+
+# ATCP++ add-on
+atcp_plus/mlp/results/**/*.partial.csv
+atcp_plus/mlp/results/**/_act_tmp_*.csv
+atcp_plus/mlp/results/**/_caus_tmp_*.csv
+atcp_plus/cnn/runs*/
+atcp_plus/cnn/data/
+atcp_plus/cnn/report/
+*.pt
+.venv/
+.pytest_cache/

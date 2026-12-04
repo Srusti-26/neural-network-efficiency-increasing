@@ -1,0 +1,22 @@
+name: atcp-plus-tests
+on: [push, pull_request]
+jobs:
+  mlp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -r requirements.txt pytest
+      - run: python tests/test_scaling.py
+      - run: python -m pytest atcp_plus/mlp/tests -q
+  cnn:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install numpy scipy pandas matplotlib pytest torch-pruning
+      - run: cd atcp_plus/cnn && python -m pytest tests -q

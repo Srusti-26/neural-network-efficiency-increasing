@@ -367,3 +367,11 @@ and matched magnitude and random baselines across three seeds.
 
 See the module's [README](sonar_causal_pruning_project/README.md) for setup,
 figures, results, limitations, and reproducibility details.
+
+
+## Follow-up: ATCP++ (collapse-safe pruning with functional compensation)
+
+After the HNIS validity study, this repository also contains `atcp_plus/`: a follow-up that fixes the allocator collapse failure identified in the paper and studies
+how much accuracy compensation-based pruning recovers with little or no retraining (10 datasets incl. 4 held-out, 20 fresh seeds each, theory, CNN pipeline).
+Start with [`atcp_plus/README.md`](atcp_plus/README.md); claims and limits are in [`atcp_plus/docs/HONEST_CLAIMS.md`](atcp_plus/docs/HONEST_CLAIMS.md).
+The HNIS code in `src/`, `scripts/`, `taskC_cnn/` is untouched.
